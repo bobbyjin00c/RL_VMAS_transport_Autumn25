@@ -1,0 +1,17 @@
+# Core
+python>=3.8
+numpy
+scipy
+torch>=1.10
+torchvision
+vmas
+
+# Notebooks (for evaluation & analysis)
+jupyter
+ipykernel
+
+# Utilities
+gymnasium
+matplotlib
+tensorboard
+tqdm
